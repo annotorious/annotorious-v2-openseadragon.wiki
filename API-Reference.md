@@ -1,0 +1,140 @@
+## Initializing OpenSeadragon Annotorious
+
+Initialize an Annotorious instance on an image with 
+
+```javascript
+var anno = OpenSeadragon.Annotorious(viewer, config);
+```
+
+The `viewer` must be an initialized OpenSeadragon viewer instance. `config` must be an object with the following properties:
+
+| Property    | Value                                                                               | Default |
+|-------------|-------------------------------------------------------------------------------------|---------|
+| ...     | ... | -       |
+
+<br/><br/>
+
+## Instance Methods
+
+### `addAnnotation(annotation)`
+
+Adds an annotation programmatically. The format is the 
+[W3C WebAnnotation model](https://github.com/recogito/annotorious-openseadragon/wiki/Web-Annotation-Model). 
+At the moment, only a single `FragmentSelector` with an `xywh=pixel` fragment is supported.
+
+| Argument     | Value                                         |
+|--------------|-----------------------------------------------|
+| `annotation` | the annotation in W3C WebAnnotation format    |
+
+<br/>
+
+### `removeAnnotation(arg)`
+
+Removes an annotation programmatically. 
+
+| Argument     | Value                                         |
+|--------------|-----------------------------------------------|
+| `arg` | the annotation in W3C WebAnnotation format or the annotation ID |
+
+<br/>
+
+### `setAnnotations(annotations)`
+
+Renders the list of annotations to the image, removing any previously
+existing annotations.
+
+| Argument      | Value                                         |
+|---------------|-----------------------------------------------|
+| `annotations` | array of annotations in W3C WebAnnotation format |
+
+
+<br/>
+
+### `loadAnnotations(url)`
+
+Loads annotations from a JSON file. The method returns a promise, in 
+case you want to perform an action after the annotations have loaded.
+
+```javascript
+anno.loadAnnotations(url).then(function(annotations) {
+  // Do something
+});
+```
+
+| Argument  | Value                                    |
+|-----------|------------------------------------------|
+| `url`     | the URL to HTTP GET the annotations from |
+
+<br/>
+
+### `getAnnotations()`
+
+Returns all annotations according to the current rendered state, in W3C Web Annotation format. 
+
+<br/>
+
+### `on(event, callback)` 
+
+Subscribe to an event. (See [Events](#events) for the list.)
+
+| Argument   | Value                                          |
+|------------|------------------------------------------------|
+| `event`    | the name of the event                          |
+| `callback` | the function to call when the event is emitted |
+
+<br/>
+
+### `off(event[, callback])`
+
+Unsubscribe from an event. If no callback is provided,
+all event handlers for this event will be unsubscribed.
+
+| Argument   | Value                                       |
+|------------|---------------------------------------------|
+| `event`    | the name of the event                       |
+| `callback` | the function used when binding to the event |
+
+<br/><br/>
+
+## Events
+
+### `selectAnnotation(annotation)` 
+
+Fired when the user selects an annotation.
+
+| Argument     | Value                                      |
+|--------------|--------------------------------------------|
+| `annotation` | the annotation in W3C WebAnnotation format |
+
+<br/>
+
+### `createAnnotation(annotation)` 
+
+Fired when a new annotation is created from a user selection.
+
+| Argument     | Value                                      |
+|--------------|--------------------------------------------|
+| `annotation` | the annotation in W3C WebAnnotation format |
+
+<br/>
+
+### `updateAnnotation(annotation, previous)`
+
+Fired when an existing annotation was updated.
+
+| Argument     | Value                                  |
+|--------------|----------------------------------------|
+| `annotation` | the updated annotation                 |
+| `previous`   | the annotation state before the update |
+
+<br/>
+
+### `deleteAnnotation(annotation)`
+
+Fired when an existing annotation was deleted.
+
+| Argument     | Value                                  |
+|--------------|----------------------------------------|
+| `annotation` | the deleted annotation                 |
+
+<br/>
