@@ -1,6 +1,6 @@
 ## Initializing OpenSeadragon Annotorious
 
-Initialize an Annotorious instance on an image with 
+Initialize Annotorious on an OpenSeadragon viewer instance with 
 
 ```javascript
 var anno = OpenSeadragon.Annotorious(viewer, config);
