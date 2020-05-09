@@ -1,0 +1,1 @@
+__[Back to Annotorious OpenSeadragon Wiki Home](https://github.com/recogito/annotorious-openseadragon/wiki)__
