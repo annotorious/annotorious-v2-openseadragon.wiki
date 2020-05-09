@@ -6,7 +6,7 @@ Initialize Annotorious on an OpenSeadragon viewer instance with
 var anno = OpenSeadragon.Annotorious(viewer, config);
 ```
 
-The `viewer` must be an initialized OpenSeadragon viewer instance. `config` must be an object with the following properties:
+The `config` is optional, and must be an object with the following properties:
 
 | Property    | Value                                                                               | Default |
 |-------------|-------------------------------------------------------------------------------------|---------|
