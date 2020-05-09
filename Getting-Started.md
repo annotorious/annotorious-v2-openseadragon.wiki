@@ -1,5 +1,5 @@
 Download the [latest release](https://github.com/recogito/annotorious-openseadragon/releases/latest)
-and include it in your web page. Make sure to include `openseadragon-annotorious.min.js` __after__ the
+and include it in your web page. Make sure to include it __after__ the
 OpenSeadragon script.
 
 ```html
