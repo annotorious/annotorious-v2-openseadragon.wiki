@@ -1,5 +1,5 @@
 [Annotorious](https://github.com/recogito/annotorious) is a JavaScript library that adds drawing and 
-commenting functionality to images in Web pages. The Annotorious OpenSeadragon plugin makes this functionality available for high-resolution zoomable images.  
+commenting functionality to images in Web pages. The Annotorious plugin for [OpenSeadragon](https://openseadragon.github.io) makes this functionality available for high-resolution zoomable images.  
 
 - [Getting Started](https://github.com/recogito/annotorious-openseadragon/wiki/Getting-Started)
   - [Annotorious and the W3C Web Annotation Model](https://github.com/recogito/annotorious-openseadragon/wiki/Web-Annotation-Model)
