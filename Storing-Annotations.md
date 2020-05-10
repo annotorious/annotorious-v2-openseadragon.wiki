@@ -1,1 +1,1 @@
-To store annotations, you need to connect the Annotorious OpenSeadragon to a storage backend. Please refer to the [documentation on the Annotorious Wiki](https://github.com/recogito/annotorious/wiki/Storing-Annotations) for more information.
+To store annotations, you need to connect the Annotorious OpenSeadragon plugin to a storage backend. Please refer to the [documentation on the Annotorious Wiki](https://github.com/recogito/annotorious/wiki/Storing-Annotations) for more information.
