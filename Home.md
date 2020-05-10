@@ -6,3 +6,4 @@ commenting functionality to images in Web pages. The Annotorious plugin for [Ope
   - [Storing Annotations](https://github.com/recogito/annotorious-openseadragon/wiki/Storing-Annotations)
 - [Online Demo](https://recogito.github.io/annotorious-openseadragon/)
 - [API Reference](https://github.com/recogito/annotorious-openseadragon/wiki/API-Reference)
+- [Contributing](https://github.com/recogito/annotorious-openseadragon/wiki/Contributing)
