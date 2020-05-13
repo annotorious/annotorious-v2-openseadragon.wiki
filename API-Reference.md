@@ -73,6 +73,12 @@ Returns all annotations according to the current rendered state, in W3C Web Anno
 
 <br/>
 
+### `destroy()`
+
+Destroys this instance of Annotorious, removing the annotation layer on the image.
+
+<br/>
+
 ### `on(event, callback)` 
 
 Subscribe to an event. (See [Events](#events) for the list.)
