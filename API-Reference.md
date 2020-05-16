@@ -73,6 +73,21 @@ Returns all annotations according to the current rendered state, in W3C Web Anno
 
 <br/>
 
+### `selectAnnotation(arg)`
+
+Selects an annotation programmatically, highlighting its shape, and opening the editor popup. 
+
+- If no argument is provided (or the annotation or ID is unknown), this method will deselect 
+  the current selection, if any
+- The method will return the selected annotation as a result
+- Note that the the `selectAnnotation` event will __not__ fire when using this method
+
+| Argument  | Value                                    |
+|-----------|------------------------------------------|
+| `arg` | the annotation or the annotation ID |
+
+<br/>
+
 ### `destroy()`
 
 Destroys this instance of Annotorious, removing the annotation layer on the image.
@@ -106,7 +121,9 @@ all event handlers for this event will be unsubscribed.
 
 ### `selectAnnotation(annotation)` 
 
-Fired when the user selects an annotation.
+Fired when the user selects an annotation. Note that this event will __not__ fire when 
+the selection is made programmatically through the `selectAnnotation(arg)` API method.
+
 
 | Argument     | Value                                      |
 |--------------|--------------------------------------------|
