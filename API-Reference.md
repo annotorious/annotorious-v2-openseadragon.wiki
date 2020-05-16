@@ -88,6 +88,28 @@ Selects an annotation programmatically, highlighting its shape, and opening the 
 
 <br/>
 
+### `panTo(arg, immediately)`
+
+Pans the OpenSeadragon viewport to the specified annotation.
+
+| Argument  | Value                                    |
+|-----------|------------------------------------------|
+| `arg` | the annotation or the annotation ID |
+| `immediately` | if `true` pans without animation |
+
+<br/>
+
+### `fitBounds(arg, immediately)`
+
+Makes the OpenSeadragon viewport pan and zoom to the bounds of the specified annotation.
+
+| Argument  | Value                                    |
+|-----------|------------------------------------------|
+| `arg` | the annotation or the annotation ID |
+| `immediately` | if `true` pans and zooms without animation |
+
+<br/>
+
 ### `destroy()`
 
 Destroys this instance of Annotorious, removing the annotation layer on the image.
